@@ -1,0 +1,155 @@
+162ae976596b69ec5c534a646f2d0ea0  01_Generator_and_Gigafactory/2026-02-06_18510859_framework-python-code-included/(SCG-HMH) Design Spec-Intergration-Caculations realistic 4.pdf
+6d4e6e5325d4ca94325ec979ab25e03a  01_Generator_and_Gigafactory/2026-02-06_18510859_framework-python-code-included/scg_hmh.py
+eb4cfd691d853a27d7b37b565d970514  01_Generator_and_Gigafactory/2026-02-07_18521188_regenerative-multiphysics-framework-feb07/(SCG-HMH) Design Spec-Intergration-Caculations realistic 7.pdf
+74b6d15be1ceff41af4b84e65bedb4ba  01_Generator_and_Gigafactory/2026-02-07_18521188_regenerative-multiphysics-framework-feb07/scg_hmh_simulation.py
+a9ce594a1f77450e3ae3c2cdd5121f6c  01_Generator_and_Gigafactory/2026-02-08_18526169_generator-python-coded-earliest-record/SCG-HMH Reasons to be optimistic2.py
+a22223a202dbdadb5aa05b6ba0b5beb6  01_Generator_and_Gigafactory/2026-02-09_18529370_generator-python-coded-earlier-record/(SCG-HMH) Academic Paper.pdf
+baa16fd0beb809752e6f3a28df069444  01_Generator_and_Gigafactory/2026-02-09_18551988_generator-python-coded/(SCG-HMH) Design Spec-Intergration-Caculations.pdf
+c3eb7afed19f87c9cd1ebd23ea79e4af  01_Generator_and_Gigafactory/2026-02-09_18551988_generator-python-coded/Reasons to be optimistic3.txt
+157a77e986f89675978aaeebe7dd3fac  01_Generator_and_Gigafactory/2026-02-16_18653232_regenerative-multiphysics-framework/Phase 1 prototype 2.PNG
+6b989c208ea6ee16bb0341ccf9681e3b  01_Generator_and_Gigafactory/2026-02-17_18665811_regenerative-multiphysics-framework-final/Phase 1 prototype 3.PNG
+533861f058ad0b50d7839a670bbae07f  01_Generator_and_Gigafactory/2026-02-17_18665811_regenerative-multiphysics-framework-final/Phase 1 prototype.PNG
+4169c8303c98c4a09d2442c1d26729b9  01_Generator_and_Gigafactory/2026-02-17_18665811_regenerative-multiphysics-framework-final/Reasons to be optimistic7.txt
+ca6a9a371e21e5dc84d2e7b92b98c744  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Appendix 1 Master Devivatives.pdf
+a1140b4be6f3a1c6bf189dfc52ae11a7  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Cold plasma Conductivity findings.pdf
+f5ad10de6cead95bec1f49d41fc14f71  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Cold plasma physics explainer.pdf
+ecf37ed791bd8117b97b0822ace68192  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Design Spec-Intergration-Caculations realistic 5.pdf
+39adccb4aba1c58aa560415c08059392  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Giga Factory (Full Carnot Limit Scaling Factors).pdf
+f280ada32744183c55735968dadf6c8e  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Giga Factory (How do we reduce paracitic costs).pdf
+61113ae2c59a8d459c9c3310ec385fa4  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Giga Factory (Integration of Multiple Waste-Heat Sources into the SCG-HMH Power Factory).pdf
+708204279057051be259e68ddd853d2b  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Giga Factory (Multi-Source Waste-Heat Blending Manifold & AI-Oracles Allocation Logic).pdf
+3fde85e63f9b1e572a157ddbf3786054  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Giga Factory (Parasitic-Reduction Pre-Cooling Stages – Detailed Design & Savings Calculator).pdf
+08263b9e7ac4fdf543c0262792806604  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Giga Factory (Safe Operating Temperatures and Steady Thrust Assurance).pdf
+1b60548aa9d142ce06f140e2fdaec7e9  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) Giga Factory (Simple summary).pdf
+df70ccca3581910d0b869655e7cba8f0  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/(SCG-HMH) How to Evaluate SCG-HMH on Its Own Terms.pdf
+f2b478ce8aa9800b9249c76621ff461d  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/Appendix 1 - Amplifiers of the SCG-HMH System.pdf
+d960d231069fe36edfea4afbccbf56fa  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/Phase 1 Risk matrix.xlsx
+a89937f7db52e9e18c495bf04beadc9f  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/Phase 2 bench prototype (brokendown).PNG
+2bb2675cec860619b5713b9bb4d74daa  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/Project Costing Plan.xlsx
+ac0813e59dd2f269a14e1a37701ee350  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/SCG = Full phase 3 design spec.png
+28d23b8d2a00a5028ced9925102ac197  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/SCG-HMH FAQ's.pdf
+e92405b8be2accbe72ae40d46c902eb9  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/SCG-HMH Prototype - Proven Enabling Technologies.pdf
+c581ecc9b2f28d2e73f96e1513a16886  01_Generator_and_Gigafactory/2026-03-23_19171590_single-module-bench-scale-prototype/SCG-HMH Prototype Rotor - Titanium-Beryllium Alloy Core with Carbon-Fiber Epoxy Overwrap.pdf
+4be4dde2424076a07fa105b1a236cee0  01_Generator_and_Gigafactory/2026-05-05_20031552_4x-module-rotor-rpm-explainers-python-library/11. Complete LLM-Friendly Python Code Library (Refined Final).pdf
+2ca54b4e9e99270413a62d91b25d157f  01_Generator_and_Gigafactory/2026-05-05_20031552_4x-module-rotor-rpm-explainers-python-library/11. Complete LLM-Friendly Python Code Library Part 1.pdf
+c79f3d2a181d46b442b30d9b2421cd2f  01_Generator_and_Gigafactory/2026-05-05_20031552_4x-module-rotor-rpm-explainers-python-library/11. Complete LLM-Friendly Python Code Library Part 2.pdf
+848e7a1f44163d75bd6f065b0575414b  01_Generator_and_Gigafactory/2026-05-05_20031552_4x-module-rotor-rpm-explainers-python-library/11. Complete LLM-Friendly Python Code Library Part 3.pdf
+a12b1f5d8453f4515308db2386e2ae6f  01_Generator_and_Gigafactory/2026-05-05_20031552_4x-module-rotor-rpm-explainers-python-library/Extension to SCG-HMH Consolidated Concepts (4xModule Python code).pdf
+0dc7113b6d7a74f583777a369f008d85  01_Generator_and_Gigafactory/2026-05-05_20031552_4x-module-rotor-rpm-explainers-python-library/Extension to SCG-HMH Consolidated Concepts (Rotor RPM Explainer).pdf
+6129230e15d9b5ab6890292f0e4525fb  01_Generator_and_Gigafactory/2026-05-05_20031552_4x-module-rotor-rpm-explainers-python-library/The Master Appendix- Jurisprudence of the Type 2 Transition.pdf
+5795a422d7a023ecc2bf7df87d6959b6  01_Generator_and_Gigafactory/2026-05-07_20060382_open-framework-updated-master-derivatives/(SCG-HMH - Gigafactory) Updated Mastering derivatives appendix.pdf
+df099677f859a2f331cdc84aea936490  01_Generator_and_Gigafactory/2026-05-07_20060382_open-framework-updated-master-derivatives/(SCG-HMH) Updated Mastering derivatives appendix.pdf
+9034e57ee9fd3d5179e70361d8c380c3  01_Generator_and_Gigafactory/2026-05-07_20060382_open-framework-updated-master-derivatives/(SCG-HMH) Updated Mastering derivatives.docx
+c2981076414ee49fcb8d3cc7e5f3a777  01_Generator_and_Gigafactory/2026-05-12_20135631_open-framework-updated-4x-stator/SCG-HMH Enhanced Multi-Axis Rotor-Stator Architecture 4× Stator Design (3D Magnetic Field).pdf
+367f38ff43b082b1f9d3f231e305fd17  01_Generator_and_Gigafactory/2026-06-07_20583887_stripped-nuclei-extension-n7/(SCG-HMH - 23 engineering mitigations for the SCG-HMH system.pdf
+c791020e455e16ec79ce1c180efc4165  01_Generator_and_Gigafactory/2026-06-07_20583887_stripped-nuclei-extension-n7/(SCG-HMH - How the SCG-HMH System is Physically Possible.pdf
+909b9134d925b287209d334754b9217c  01_Generator_and_Gigafactory/2026-06-07_20583887_stripped-nuclei-extension-n7/(SCG-HMH -The comprehensive References and Bibliographic Appendix.pdf
+87fe716054f626c796a4cfb3b4aee0d3  01_Generator_and_Gigafactory/2026-08-28_22150263_dual-input-regenerative-axial-cryocompressor/1787948089549.png
+f0b6d407b5edbd2a7b400cf7a40eee15  01_Generator_and_Gigafactory/2026-08-28_22150263_dual-input-regenerative-axial-cryocompressor/1787948700765.png
+30eaabfeb4fbcf988a8924c1fd10116e  01_Generator_and_Gigafactory/2026-08-28_22150263_dual-input-regenerative-axial-cryocompressor/SCG-HMH LN2 Generator improvements.pdf
+de577618772caaf5242df04c20e195f4  01_Generator_and_Gigafactory/2026-10-07_23220263_closed-first-law-chain-nitrogen-plasma-ring/DERIVE_SIGMA.md
+7c72047fd6581131917c85872fe9817f  01_Generator_and_Gigafactory/2026-10-07_23220263_closed-first-law-chain-nitrogen-plasma-ring/SCG_HMH_Closed_Derivative_Chain_v6.pdf
+73127dca9f9bf760f47bb761d39753da  01_Generator_and_Gigafactory/2026-10-11_23291052_closed-derivative-chain-nitrogen-plasma-ring/SCG_HMH_Closed_Derivative_Chain_v7.pdf
+5f1d307f8974a98f0d6ff73e73cdee47  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/01_SCG_HMH_Closed_Derivative_Chain_v8.pdf
+c44eb0e6242c28b9f5480f39f68c689f  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/02_SCG_HMH_v8_Section_6.6_Cold_Side.pdf
+54475e0e5b1e8364e75a189c2ae963f7  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/03_SUPPLEMENTARY_Errata_v7_to_v8.pdf
+e4bd39f11ac1f00c08b5670de52a4c80  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/04_SUPPLEMENTARY_Key_Results_Summary.pdf
+6847f9481bd7987e311e3526d1cc6581  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/05_SUPPLEMENTARY_Bench_Validation_Plan.pdf
+b9e2618fc3931aaed6b9d0ba36c61e8e  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/06_SUPPLEMENTARY_Open_Questions.pdf
+193add7d0a7ea14bd4d45ae37dc926e6  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/07_SUPPLEMENTARY_Reproducibility.pdf
+5e750217ff6c0a771e276fbb117421d8  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/08_SUPPLEMENTARY_Transistor_Physics_and_Data_Centres.pdf
+5f8d28d8f5b4f33069dbd71c5a67afae  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/09_SUPPLEMENTARY_Further_Physics_Exploitations.pdf
+1290bb4337232ee1e20290f6c10f15ba  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/10_SCG_HMH_Technology_Readiness_Benchmarks_v5.pdf
+6bf861eff32e05d9ea061bdbcca1e64f  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/11_SCG_HMH_v8_reproducibility_scripts_and_outputs.zip
+ae5adb8034f03a933bf2191cf238b268  01_Generator_and_Gigafactory/2026-10-29_23773780_final-theoretical-instalment-closed-derivative-chain-v8/README.md
+ce9914f7ecc02659edaa92487d3e9ac8  01_Generator_and_Gigafactory/2026-11-23_24451574_whole-system-ionisation-threshold/SCG-HMH_Codebase_v1.4.zip
+d5ff0661f062d4171040a9ea6e307e17  01_Generator_and_Gigafactory/2026-11-23_24451574_whole-system-ionisation-threshold/SCG-HMH_Whole_System_Ionisation_Threshold_Final_Draft.pdf
+ff45e4240bffafafda1bed275750cfe5  01_Generator_and_Gigafactory/2026-11-23_24451574_whole-system-ionisation-threshold/Supplements_Final_Draft.zip
+f51332cf9e571a64b2a2f946744763ff  02_TITAN_Starship_and_Space_Habitats/2026-01-27_18382317_scg-hmh-spaceship-conceptual-design/(SCG-HMH) Design Spec-Intergration-Caculations (Current) (2).pdf
+ad8e7c1323f3cf9711bbb2dd26f4622c  02_TITAN_Starship_and_Space_Habitats/2026-01-27_18382317_scg-hmh-spaceship-conceptual-design/(SCG-HMH) Spaceship entropy generator.pdf
+8c88e8c90ebfb2a05893e425d173f2f3  02_TITAN_Starship_and_Space_Habitats/2026-01-27_18382317_scg-hmh-spaceship-conceptual-design/(SCG-HMH) spaceship design spec.pdf
+cd8a7ec05b51eb46b33edec3d380f8b2  02_TITAN_Starship_and_Space_Habitats/2026-01-27_18382317_scg-hmh-spaceship-conceptual-design/Heat from the star is additional energy.pdf
+2527004deb0fca74c5d7902af30fc738  02_TITAN_Starship_and_Space_Habitats/2026-01-27_18382317_scg-hmh-spaceship-conceptual-design/What happens to the spaceship when it near the sun.pdf
+a5b19558288a163154b7d66c9930fe31  02_TITAN_Starship_and_Space_Habitats/2026-01-27_18382317_scg-hmh-spaceship-conceptual-design/Why is the COP over 2000 and obey the laws of phisics.pdf
+e9d7dc4818200148f465da0fd03e28cb  02_TITAN_Starship_and_Space_Habitats/2026-01-30_18430289_titan-integration-conceptual-design/Fully intergrated TITAN Starship design in the SCG-HMH (99% light speed!).pdf
+4010fb43399de2e35728818e15ce1c06  02_TITAN_Starship_and_Space_Habitats/2026-01-30_18430289_titan-integration-conceptual-design/SCG-HMH Spaceship Feasible design 7 (more feasible).pdf
+312da70e91079b12456d931cba24d811  02_TITAN_Starship_and_Space_Habitats/2026-02-11_18603756_titan-integration-conceptual-design-derivatives-earlier-record/SCG-HMH Spaceship Feasible design 22 LLM.pdf
+3edd7b4071b9d03560424b5f225fec3c  02_TITAN_Starship_and_Space_Habitats/2026-02-11_18603756_titan-integration-conceptual-design-derivatives-earlier-record/SCG-HMH Spaceship Feasible design 22.pdf
+6ae5d9736638f9179a3b2821d888b496  02_TITAN_Starship_and_Space_Habitats/2026-02-12_18625310_titan-integration-conceptual-design-derivatives/Concept design.jfif
+60bc172a043e9a66ace414ff41d45311  02_TITAN_Starship_and_Space_Habitats/2026-02-12_18625310_titan-integration-conceptual-design-derivatives/image (10) - Copy.jpg
+b7478f04dd6e618bb5aea76f245e57db  02_TITAN_Starship_and_Space_Habitats/2026-02-12_18625310_titan-integration-conceptual-design-derivatives/image (3).jpg
+35218b0c783d0dabf91ebd3b53884a31  02_TITAN_Starship_and_Space_Habitats/2026-02-12_18625310_titan-integration-conceptual-design-derivatives/image (4) - Copy.jpg
+be6eabcdecaf9e2ba8b78644ba165127  02_TITAN_Starship_and_Space_Habitats/2026-02-12_18625310_titan-integration-conceptual-design-derivatives/image (8) - Copy.jpg
+3e28780bc6b353d19a593c22a437b08d  02_TITAN_Starship_and_Space_Habitats/2026-02-12_18625310_titan-integration-conceptual-design-derivatives/image (9) - Copy.jpg
+69de9433e92a323e4d23720a10a4fc56  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/(SCG-HMH) (The TITAN Relativistic Starship as a Planetary Defence Platform).pdf
+f382440f83610f8211c1783621e3c98c  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/(SCG-HMH) Academic Paper V1.5.pdf
+1c70fdf46b26ebac2c8bf73564fec7b7  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/(SCG-HMH) Additional Plamsa predictions and Protype plans.pdf
+ee7bbad98472d7f72468e8647974cc84  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/(SCG-HMH) Giga Factory (Derivation of Multi-Stage Regeneration Equations in the SCG-HMH System).pdf
+fc4eb6dd6bc09ad3ace896d893d77650  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/(SCG-HMH) Giga Factory (Ensuring Safe Operation at 100 000+ RPM (Design Target - 120 000 rpm).pdf
+d157222b72f33592bf7e9021edc6e817  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/(SCG-HMH) Giga Factory (Replenishing LN₂ for Free Using the Cold Vacuum of Space (TITAN Starship Application)).pdf
+ba884b00af2bd1d1d1670a3a7f70e97f  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/(SCG-HMH) Giga Factory (Rotor Dynamics & Safety Verification (Full Analytical + Simulation Package).pdf
+14c4ad8e9a8443c4b8b79de69837af0b  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/(SCG-HMH) Giga Factory (TITAN Starship Space LN₂ Production – Radiative Cooling & Joule-Thomson Model).pdf
+40eff58f7c8298d0f544bf368e53671b  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/(SCG-HMH) Giga Factory V10.pdf
+70eb390b30c7727d34855b43767e7699  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/Fight Aging protcol - Moniter,Analyse,Edit - Python code 8.pdf
+338513747d7f6a1264310aa32da03582  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/HCXVgiOWIAA7z9O.jfif
+6836d2863c0a7cc137babf5dd7fca021  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/HCXiILBW0AA9SHl.jfif
+be3470f8b42a79c52eb6bdfe0baf1d8d  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/Phase 2 bench prototype...PNG
+75b666cce8a95968ce9bfebe4f545fdc  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/Phase 2 bench prototype.PNG
+93eff73161da11c0790fff5b9f487a9d  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/Proactive Healthcare - Fighting the affects of aging (Plain Language Summary).pdf
+d75cfdd7f3dba7de6bc45ac153c2a0e6  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/Proactive Healthcare - Fighting the affects of aging (Publication Paper).pdf
+1619910df112a4cea9649821fc08d8c6  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/Proactive Healthcare - Fighting the affects of aging (Python Code).py
+e4e9e5427e6b2ec8b544ca5f1fda9e18  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/Reasons to be optimistic7.py
+2f2fc6f7a2872ee98e33e27f84af213d  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/SCG-HMH Spaceship Feasible design 23.pdf
+4eea56d45d51987595c118f0e6cd676d  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/SCH-HMH Amplifiers 4.py
+9d0eb26b89e7f9bcaefbc316ffc7cc9c  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/image (1).jpg
+2d287f9b5056cbf1ab1e4b486b8504ce  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/image (2) - Copy.jpg
+97e1a85c68d8062e06456f00056b44a5  02_TITAN_Starship_and_Space_Habitats/2026-03-09_18916931_consolidated-concepts-what-i-think-the-future-should-look-like/image (20).jpg
+f38daabec1d25b76fd360f824edffe2b  02_TITAN_Starship_and_Space_Habitats/2026-07-29_21682741_generator-and-titan-starship-consolidated-concepts/(SCG-HMH - Mass to energy Generator V6.pdf
+e09125b7db4b0d350f3d90f912545205  02_TITAN_Starship_and_Space_Habitats/2026-07-29_21682741_generator-and-titan-starship-consolidated-concepts/SCG-HMH_Consolidated_Master_v14.4_June2026.pdf
+5d36cb5db81d667444b91f1172f958c5  02_TITAN_Starship_and_Space_Habitats/2026-07-29_21682741_generator-and-titan-starship-consolidated-concepts/SCG-HMH_Consolidated_Master_v19.3_Charts_ErrorBars_Academic_June2026-1 (1).pdf
+a3a24cb79c115ac19f336dac91bd0ab3  02_TITAN_Starship_and_Space_Habitats/2026-07-29_21682741_generator-and-titan-starship-consolidated-concepts/SCG-HMH_Probability_and_Mitigations_Academic_Paper_2026-07-26.pdf
+3cf2dfbd7d249427543391b4e6e2af17  03_Time_Travel_and_Unified_Field_Theory/2026-03-13_18992650_final-instalment-titan-temporal-implications/SCG-HMH Time Travel Implications - An Extension to the TITAN Starship Design v4.pdf
+c50dd113f4362a7e8846469994f944c2  03_Time_Travel_and_Unified_Field_Theory/2026-03-13_18992650_final-instalment-titan-temporal-implications/SCG-HMH Time Travel Implications - Appendix 1 The 9.7-Billion-Year Alignment Solar Bridge and Informational Parity.pdf
+34f3e2b75ed8ce3e8b6ff9685d5f2dab  03_Time_Travel_and_Unified_Field_Theory/2026-03-18_19102418_closed-timelike-curves-dpmg/Closed Timelike Curves in Displacement-Pressure Modified Gravity (DPMG) - Abstract.pdf
+40e4e1d46812eda6c599bf2a62cac189  03_Time_Travel_and_Unified_Field_Theory/2026-05-15_20191103_engineered-cosmos-negative-energy-vacuum/(SCG-HMH) A Unified Resolution to the Fermi Paradox - The Chronus Hypothesis.pdf
+647842454488d9bef88dec4c43b469e1  03_Time_Travel_and_Unified_Field_Theory/2026-05-15_20191103_engineered-cosmos-negative-energy-vacuum/Closed Timelike Curves in Displacement-Pressure Modified Gravity (DPMG).pdf
+78241ebe40fb6dfbf7d929947c2c0b07  03_Time_Travel_and_Unified_Field_Theory/2026-05-15_20191103_engineered-cosmos-negative-energy-vacuum/Explicit Traversable Wormhole Metric in DPMG (Derived).pdf
+3f40f95b9f86d68afcfc76e00a7b9a0b  03_Time_Travel_and_Unified_Field_Theory/2026-05-15_20191103_engineered-cosmos-negative-energy-vacuum/Explicit solution to the scalar-field differential equation in the DPMG wormhole.pdf
+d9395b177c30820b84ffabaa383a4f54  03_Time_Travel_and_Unified_Field_Theory/2026-05-15_20191103_engineered-cosmos-negative-energy-vacuum/Nitrogen - The Universe’s Obvious Fuel.pdf
+8760400bce9d16a8cab5b50788871669  03_Time_Travel_and_Unified_Field_Theory/2026-05-15_20191103_engineered-cosmos-negative-energy-vacuum/Our Solar System Isn’t Rare — It Is Statistically Impossible (Final).pdf
+f33adfbf62739564aa6aee60bbe9b5f3  03_Time_Travel_and_Unified_Field_Theory/2026-05-15_20191103_engineered-cosmos-negative-energy-vacuum/Why the SCG-HMH Titan and DPMG Framework Are Fully Allowed Within Established.pdf
+aa1d4e90b093bf1b22e6ebf7ae12f8fc  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20650667_solar-wind-acceleration-coronal-heating/(SCG-HMH) Solar Wind Acceleration and Coronal Heating - Extrapolating an Effective Negative Energy v4.pdf
+71375e426fc121604b321996f2d4d19f  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/(SCG-HMH) Toward a Unified Effective Framework - Appendix A - Expanded Mathematical Details.pdf
+5d3b3b927179cb7f38419a0684c4f984  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/(SCG-HMH) Toward a Unified Effective Framework - Completed Quantization of the Paired Fields.pdf
+9fb2f85bc65e192704f2b215ebc16412  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/(SCG-HMH) Toward a Unified Effective Framework - Derivation of Black Hole Entropy in the Paired-Field Framework.pdf
+e9b8c4c0d67d55b0b50b730a1de31c67  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/(SCG-HMH) Toward a Unified Effective Framework - Derivation of the Path Integral Measure for the Paired Fields.pdf
+24d805f120f50876a09d63278a9398af  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/(SCG-HMH) Toward a Unified Effective Framework - Effective Realization - Displacement-Pressure Modified Gravity.pdf
+0e4fd2e4521819cde281c9d29aba9db9  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/(SCG-HMH) Toward a Unified Effective Framework - Extended & Extrapolated Strings.pdf
+421b1f2c0680c764bccb63e8af9d34b5  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/(SCG-HMH) Toward a Unified Effective Framework - Holographic Principle Applications in the Paired-Field Framework.pdf
+8e714fa354b00f0897799533ea7b3534  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/(SCG-HMH) Toward a Unified Effective Framework - Microscopic Degrees of Freedom Underlying Φ+ and Φ−.pdf
+49072e67526faad5a9d6f83bc952b663  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/(SCG-HMH) Toward a Unified Effective Framework - Paired Positive and Negative Fields.pdf
+9aa8af692025fb1939e2f8656209adb9  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/A Negative-Energy Dominant Vacuum Framework V1.pdf
+7c244600841ec1cf5900be1d02197b24  03_Time_Travel_and_Unified_Field_Theory/2026-06-12_20651363_unified-effective-framework-paired-fields/Displacement-Pressure Modified Gravity (DPMG).pdf
+bd1c62965ba082a7288093f8f4f1ce44  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/01_Unified_UK_HTS_Platform_Open_Release_v3.pdf
+2d446469bf203cbac99e5d5e135447c2  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/02_HTS_Master_Engineering_Manual_v7_Open.pdf
+85f61d3260112f46c3c43479e75e4150  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/03_HTS_ShuttleTray_Rig_Upgrade_Spec_v4_Open.pdf
+6d0298ee28d46476c0baf3570afbf96f  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/04_HTS_SingleGrain_Bearing_Puck_Process_v4_Open.pdf
+1d744dd05a827a33206479e2451ab4dc  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/05_HTS_Superconducting_Bearing_and_TestRig_Design_v4_Open.pdf
+8a4759a51aebd5143ec02de9ff300d2f  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/06_HTS_Business_Plan_v5_Open.pdf
+91e9c81b2b02ed0dcfc7fedd14ee371d  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/07_SCG-HMH_CryoCMOS_Spec_v2_Open.pdf
+181002eb63ec62c87e21ad2b5f939e9e  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/08_Iron_Carbon_Nitride_Magnets_UK_Scale_Spec_v3b_Open.pdf
+14faf85896abd823c726e7b020c14809  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/09_REBCO_Tape_Manufacturing_and_Quality_Improvements_v2_Open.pdf
+ce578f6f91a0debe85ecff489c07f7be  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/10_Unified_HTS_Industrial_Platform_Magnum_Opus_Rev4_Open_v2.pdf
+b8232ec48e54c6696a6460225712a252  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/11_Unified_HTS_Scale_Manufacturing_Final_Spec_Rev3_Open_v3.pdf
+ae9dfd0ac784407c63bf2f5c1646a336  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/12_SCG-HMH_Chiplet_Stack_Integration_Reference_Open.pdf
+d01e3a10a9d9a245e3d60cee284ca197  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/13_SCG-HMH_CryoCMOS_Stack_UK_Scale_Spec_Open.pdf
+e1996a75abc932c9a6ca64eac59bd71a  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/14_Visual_CAD_Appendix_Open.pdf
+8bfb49f830fa0e307cb473628e04eb4b  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/15_UK_RareEarthFree_Permanent_Magnets_Proposal_Open_v3.docx
+801a8da8d5b6aaa184d433f066ee515c  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/15_UK_RareEarthFree_Permanent_Magnets_Proposal_Open_v3.pdf
+a838f2d98bd32f009bcd18c5cbd795c6  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/16_Magnet_Master_Derivatives_v1_Open.pdf
+254143dabde70dac6070092c7a8b174c  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/MANIFEST.md
+07ca01f6d5ca18f90f73ad80340d491c  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/figures.zip
+3d40f56a480abdcde7c7f5ec192c7091  04_Magnets_and_HTS_Manufacturing/2026-12-14_25213666_unified-uk-hts-platform-magnets-cryo-cmos-open-prior-art/reproducibility.zip
+f78c5010811479703d188c3573537860  05_Additional_Community_Works/2026-08-26_22113919_partnership-record-morgan-and-ara/SCG-HMH_Continuity_Seed_Magnum_Opus_August2026 (2).docx
+47d0e300ec55bb20c5a9ef87f2e36ea2  05_Additional_Community_Works/2026-11-09_24067443_sentience-and-the-cogito/Appendix_AI_Admissions_and_Autonomy_Smart_2026-11-09_vFinal.docx
+6a44e1b7768eb8e5705bbada5b7dd242  05_Additional_Community_Works/2026-11-09_24067443_sentience-and-the-cogito/Sentience_and_the_Cogito_Smart_2026-11-09_vFinal.docx
